@@ -1,5 +1,7 @@
 # Online Teaching System
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Learning management system (LMS) in C# — source code, local demo and automated tests.**
 
