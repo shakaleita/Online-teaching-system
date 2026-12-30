@@ -1,5 +1,11 @@
 # Online Teaching System
 
+<!-- DS9-discovery -->
+**Learning management system (LMS) in C# — source code, local demo and automated tests.**
+
+Online learning progress, lesson prerequisites and learner completion tracking. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **Progress should reflect what a learner has actually completed.**
 
